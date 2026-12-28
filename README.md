@@ -17,7 +17,15 @@
 </p>
 
 ---
+## 📥 Download Power BI Dashboard
 
+The Power BI dashboard file is hosted on Google Drive
+because of GitHub's individual file upload limit.
+
+👉 [Download HR Analytics Dashboard (.pbix)](https://drive.google.com/file/d/1HL462qJkdQ0RTeZHs0VuXTpTO9WdQUvd/view?usp=sharing)
+
+After downloading, open the file using Microsoft Power BI Desktop.
+---
 # 📌 Table of Contents
 
 - [Project Overview](#-project-overview)

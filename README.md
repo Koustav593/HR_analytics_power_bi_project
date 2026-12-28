@@ -26,6 +26,12 @@ because of GitHub's individual file upload limit.
 
 After downloading, open the file using Microsoft Power BI Desktop.
 ---
+## 📸 Dashboard Preview
+
+<p align="center">
+  <img src="Dashboard.jpg" width="100%" alt="HR Analytics Dashboard"/>
+</p>
+---
 # 📌 Table of Contents
 
 - [Project Overview](#-project-overview)

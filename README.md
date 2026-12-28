@@ -75,19 +75,7 @@ The major objectives of this project are:
 - Explore job-role-wise employee attrition.
 - Understand the relationship between employee tenure and attrition.
 - Build an interactive dashboard for HR data exploration.
-- Present important business insights through data visualization.
-
----
-
-# 📸 Dashboard Preview
-
-<p align="center">
-  <img src="dashboard.png" width="100%" alt="HR Analytics Power BI Dashboard"/>
-</p>
-
-*Interactive HR Analytics Dashboard developed using Microsoft Power BI.*
-
----
+- Present important business insights through data visualization 
 
 ## 📂 Dataset Information
 

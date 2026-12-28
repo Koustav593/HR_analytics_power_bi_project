@@ -89,6 +89,36 @@ The major objectives of this project are:
 
 ---
 
+## 📂 Dataset Information
+
+The HR Analytics dataset used in this project is publicly available on Kaggle.
+
+- **Dataset Name:** HR Analytics Dataset
+- **Source:** Kaggle
+- **Domain:** Human Resources Analytics
+
+### 🔗 Dataset Download
+
+[![Kaggle Dataset](https://img.shields.io/badge/Kaggle-Download%20Dataset-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/anshika2301/hr-analytics-dataset)
+
+**Dataset Link:**  
+https://www.kaggle.com/datasets/anshika2301/hr-analytics-dataset
+
+### Dataset Features
+
+The dataset contains employee-related information, including:
+
+- Employee demographics
+- Department and job role
+- Monthly income
+- Education and education field
+- Job satisfaction
+- Years at company
+- Employee attrition status
+
+The dataset is used to analyze workforce distribution, identify employee attrition patterns, and generate meaningful HR insights.
+
+---
 # 🏗️ Project Architecture
 
 The following diagram represents the overall architecture of the project.
